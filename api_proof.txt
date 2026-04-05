@@ -1,0 +1,83 @@
+======================================================
+                 FINAL API DEMO CHECK                 
+======================================================
+
+▶ [POST] /api/auth/login
+STATUS: 200 OK
+RESPONSE:
+{
+  "success": true,
+  "data": {
+    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI5NDhhYjhkNy0wMGFkLTQ2YWEtODNlMi03ZjQyYzIxMjMwZTIiLCJlbWFpbCI6ImFkbWluQGZpbmFuY2UuZGV2Iiwicm9sZSI6IkFETUlOIiwiaWF0IjoxNzc1MDcwMDcxLCJleHAiOjE3NzUxNTY0NzF9.c8JgO0p5hRRHZYqDauztZosxcl8wKFdHVxURgnRJV4E",
+    "user": {
+      "id": "948ab8d7-00ad-46aa-83e2-7f42c21230e2",
+      "name": "Alice Admin",
+      "email": "admin@finance.dev",
+      "role": "ADMIN",
+      "status": "ACTIVE"
+    }
+  }
+}
+
+▶ [GET] /api/records?limit=2
+STATUS: 200 OK
+RESPONSE:
+{
+  "success": true,
+  "data": [
+    {
+      "id": "3c5e15a9-d749-4248-9c24-a8195e35bb5b",
+      "amount": 85000,
+      "type": "INCOME",
+      "category": "Salary",
+      "date": "2024-06-15T00:00:00.000Z",
+      "notes": "Monthly salary - June",
+      "createdBy": "948ab8d7-00ad-46aa-83e2-7f42c21230e2",
+      "createdAt": "2026-04-01T17:01:36.475Z",
+      "updatedAt": "2026-04-01T17:01:36.475Z",
+      "user": {
+        "id": "948ab8d7-00ad-46aa-83e2-7f42c21230e2",
+        "name": "Alice Admin",
+        "email": "admin@finance.dev"
+      }
+    },
+    {
+      "id": "49d506d4-99e0-4f57-9a26-470f77db1616",
+      "amount": 3900,
+      "type": "EXPENSE",
+      "category": "Utilities",
+      "date": "2024-06-08T00:00:00.000Z",
+      "notes": "Monthly utilities",
+      "createdBy": "948ab8d7-00ad-46aa-83e2-7f42c21230e2",
+      "createdAt": "2026-04-01T17:01:36.475Z",
+      "updatedAt": "2026-04-01T17:01:36.475Z",
+      "user": {
+        "id": "948ab8d7-00ad-46aa-83e2-7f42c21230e2",
+        "name": "Alice Admin",
+        "email": "admin@finance.dev"
+      }
+    }
+  ],
+  "meta": {
+    "total": 26,
+    "page": 1,
+    "limit": 2,
+    "totalPages": 13
+  }
+}
+
+▶ [GET] /api/dashboard/summary
+STATUS: 200 OK
+RESPONSE:
+{
+  "success": true,
+  "data": {
+    "totalIncome": 555700,
+    "totalExpense": 192900,
+    "netBalance": 362800
+  }
+}
+
+======================================================
+✅ ALL SYSTEMS VALIDATED AFTER RESTART
+======================================================
